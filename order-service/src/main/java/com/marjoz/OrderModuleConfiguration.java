@@ -1,13 +1,11 @@
 package com.marjoz;
 
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.scheduling.annotation.EnableScheduling;
 import tools.jackson.databind.ObjectMapper;
 
-@ComponentScan(basePackages = "com.marjoz")
 @Configuration(proxyBeanMethods = false)
 @EnableScheduling
 class OrderModuleConfiguration {
