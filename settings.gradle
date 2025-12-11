@@ -1,0 +1,5 @@
+rootProject.name = 'Outbox-Pattern'
+include 'order-service'
+include 'payment-service'
+include 'integration-tests'
+
