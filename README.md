@@ -142,7 +142,7 @@ Unsent events remain in Outbox until retried.
 
 ## 🚀 How to Run
 
-To run the project, you have two options:
+To run the project, use Docker Compose:
 
 ### 1. Using Docker Compose
 
